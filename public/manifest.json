@@ -1,0 +1,16 @@
+{
+  "name": "BARBER MEN AI",
+  "short_name": "BarberMenAI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#040814",
+  "theme_color": "#060B18",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
