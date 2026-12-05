@@ -1,4 +1,4 @@
-```react
+
 import React, { useState, useEffect, useRef, useMemo, useId, Component } from 'react';
 import {
   Home,
@@ -4110,4 +4110,4 @@ export default function App() {
     </AppErrorBoundary>
   );
 }
-```
+
